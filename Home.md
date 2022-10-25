@@ -1,5 +1,14 @@
 Welcome to the androidJetpackCamerax wiki!
 
+参考：
+
+https://developer.android.com/training/camerax?hl=zh-cn
+
+https://developer.android.com/codelabs/camerax-getting-started?hl=zh-cn#1
+
+
+
+
 一、依赖
 
 dependencies {
