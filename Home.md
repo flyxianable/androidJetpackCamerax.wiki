@@ -1,15 +1,21 @@
 Welcome to the androidJetpackCamerax wiki!
 
-参考：
+# 参考：
 
+## 【总揽】
 https://developer.android.com/training/camerax?hl=zh-cn
 
+**### 以下两个地址都是官方的，有两套指南，建议用第二个java和kotlin可以切换着看。**
+
+## 【Kotlin】
 https://developer.android.com/codelabs/camerax-getting-started?hl=zh-cn#1
 
+## 【java】
+这个地址有java和koltin两种代码，可以对照着看
+https://developer.android.com/training/camerax/preview?hl=zh-cn
 
 
-
-一、依赖
+## 一、依赖
 
 dependencies {
 
